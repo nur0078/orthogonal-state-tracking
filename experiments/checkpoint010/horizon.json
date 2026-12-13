@@ -1,0 +1,38 @@
+[
+  {
+    "epsilon": 0.1,
+    "max_error": 0.0999583385413568,
+    "certified_steps": 7,
+    "skew_norm": 19.983330554894046,
+    "first_strict_negation_error": 16,
+    "start": 14,
+    "gap": 0.02919952230128825
+  },
+  {
+    "epsilon": 0.03,
+    "max_error": 0.02999887501265641,
+    "certified_steps": 23,
+    "skew_norm": 66.6616665916653,
+    "first_strict_negation_error": 53,
+    "start": 13,
+    "gap": 0.01920249290169246
+  },
+  {
+    "epsilon": 0.01,
+    "max_error": 0.00999995833338581,
+    "certified_steps": 70,
+    "skew_norm": 199.99833333055773,
+    "first_strict_negation_error": 158,
+    "start": 14,
+    "gap": 0.00920354326881384
+  },
+  {
+    "epsilon": 0.003,
+    "max_error": 0.0029999988750005263,
+    "certified_steps": 235,
+    "skew_norm": 666.666166666614,
+    "first_strict_negation_error": 524,
+    "start": 5,
+    "gap": 0.0012036729144806468
+  }
+]

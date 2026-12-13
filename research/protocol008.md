@@ -1,0 +1,7 @@
+# Study 008 | Local scale control
+
+Frozen before new fits, after Study 007 inspection. This is a conditional sensitivity analysis on the same six tasks, seeds 301–312 and splits. No independent replication or tuning. Study 007 halves raw initialization in the squared arm, matching initial rotations to first order but leaving a different derivative with respect to raw parameters. Is there a positive 12-step advantage after matching this derivative at zero?
+
+Fit only C(2A) where A = M − Mᵀ with M initialized identically to the squared arm (0.01 Gaussian). Both maps have derivative 4H in skew direction H at zero. This single chart still excludes −1. Reuse the archived squared and ordinary 300-update joint fits (checkpoint015), same codes, decoder initialization, biases, draws, AdamW, supervised triples and evaluation as protocol007. Run 72 CPU fits with torch 2.10.0+cpu. Preserve predictions and check draws and scores. No stopping or selection based on outcomes.
+
+Primary contrast squared minus scaled single at 12, in percentage points. As in 007 average the six fixed tasks equally per seed and require positive means in both strata and two-sided exact sign p < .05 across seeds (discard ties). Report mean and 95% percentile interval from 50,000 paired seed resamples (NumPy default_rng 7007). Other horizons and scaled minus original are exploratory. No claim of causal identification even if positive. Higher derivatives, reachable matrices, numerical environments and optimization paths can differ.
